@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clipboard Board -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,24h40c2.2,0 4,1.8 4,4v52c0,2.2 -1.8,4 -4,4H34c-2.2,0 -4,-1.8 -4,-4V28C30,25.8 31.8,24 34,24z" />
+    
+    <!-- Clipboard Top clip shadow/accent -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M44,20h20c1.1,0 2,0.9 2,2v4c0,1.1 -0.9,2 -2,2H44c-1.1,0 -2,-0.9 -2,-2v-4C42,20.9 42.9,20 44,20z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M48,18h12c1.1,0 2,0.9 2,2v2c0,1.1 -0.9,2 -2,2H48c-1.1,0 -2,-0.9 -2,-2v-2C46,18.9 46.9,18 48,18z" />
+
+    <!-- Checklist lines -->
+    <!-- Line 1: Checkmark 1 and short line -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M38,40l4,4l8,-8l-1.5,-1.5l-6.5,6.5l-2.5,-2.5z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M54,38h16v2H54z" />
+
+    <!-- Line 2: Checkmark 2 and short line -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M38,54l4,4l8,-8l-1.5,-1.5l-6.5,6.5l-2.5,-2.5z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M54,52h16v2H54z" />
+
+    <!-- Line 3: Checkmark 3 and short line -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M38,68l4,4l8,-8l-1.5,-1.5l-6.5,6.5l-2.5,-2.5z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M54,66h16v2H54z" />
+</vector>

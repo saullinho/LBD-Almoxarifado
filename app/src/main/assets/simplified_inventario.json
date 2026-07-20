@@ -1,0 +1,2214 @@
+[
+  {
+    "codigo_caixa": "ESL6A",
+    "nome_caixa": "CASE, Baú: Com rodas; 190x70x100cm",
+    "fabricante_caixa": "Capcase",
+    "itens": [
+      {
+        "descricao": "ACESSÓRIOS TRUSS, Kit: P/ Line Array; Ferramentas; 12 x emendas; 24 x travas; 24 x cupilhas; 1 x manilha; 2 x pinos de acoplamento",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "CHAVE, Combinada: 30mm",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "CORDA, Estrutura: 10m; 1 x mosquetão",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "CUPILHA, Estrutura: P/ Truss; Aço",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 24,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "EMENDA, Estrutura: P/ Truss; Aço",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 12,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "MALETA, Ferramentas: 5 gavetas",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "MANILHA, Estrutura: Reta; Forma em \"U\"; Aço; Pequena",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 1,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "MARTELO, Ferramenta: Borracha; 60mm",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "PINO DE ACOPLAMENTO, Estrutura: 75mm; Aço",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 2,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "TRAVA, Estrutura: P/ Truss; Aço",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 24,
+        "etiqueta": "ESL6AA"
+      },
+      {
+        "descricao": "BARRA, Apoio: Curto; C/ Pé nivelador; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 2,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "BARRA, Apoio: Longo; C/ Pé nivelador; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 2,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "BASE, Truss: Móvel; 4 x pés niveladores; 4 x trava; 4 x cupilha; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "CAIXA, P/Talha",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "CINTA CATRACA, Amarração: Poliéster",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "GUINCHO, Manual: Preto; C/ Cabo de Aço e Gancho; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "GUINCHO, Suporte; C/ barra niveladora; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "NÍVEL, Ferramenta: 1m; 0 a 90 graus; Reforçado magnético; Alumínio",
+        "sn": null,
+        "fabricante": "Guepar",
+        "quantidade": 1,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "SUPORTE, Talha: C/ 1 gancho; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "TALHA, Manual: 2T; 8m; C/ Corrente e Bolsa",
+        "sn": null,
+        "fabricante": "HM-D",
+        "quantidade": 1,
+        "etiqueta": "ESL6A"
+      },
+      {
+        "descricao": "TORRE, Box Truss: 155x30x30cm; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6A"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "ESL6B",
+    "nome_caixa": "CASE, Baú: Com rodas; 190x70x100cm",
+    "fabricante_caixa": "Capcase",
+    "itens": [
+      {
+        "descricao": "ACESSÓRIOS TRUSS, Kit: P/ Line Array; Ferramentas; 12 x emendas; 24 x travas; 24 x cupilhas; 1 x manilha; 2 x pinos de acoplamento",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "CHAVE, Combinada: 30mm",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "CORDA, Estrutura: 10m; 1 x mosquetão",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "CUPILHA, Estrutura: P/ Truss; Aço",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 24,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "EMENDA, Estrutura: P/ Truss; Aço",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 12,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "MALETA, Ferramentas: 5 gavetas",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "MANILHA, Estrutura: Reta; Forma em \"U\"; Aço; Pequena",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 1,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "MARTELO, Ferramenta: Borracha; 60mm",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "PINO DE ACOPLAMENTO, Estrutura: 75mm; Aço",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 2,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "TRAVA, Estrutura: P/ Truss; Aço",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 24,
+        "etiqueta": "ESL6BA"
+      },
+      {
+        "descricao": "BARRA, Apoio: Curto; C/ Pé nivelador; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 2,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "BARRA, Apoio: Longo; C/ Pé nivelador; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 2,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "BASE, Truss: Móvel; 4 x pés niveladores; 4 x trava; 4 x cupilha; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "CAIXA, P/Talha",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "CINTA CATRACA, Amarração: Poliéster",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "GUINCHO, Manual: Preto; C/ Cabo de Aço e Gancho; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "GUINCHO, Suporte; C/ barra niveladora; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "NÍVEL, Ferramenta: 1m; 0 a 90 graus; Reforçado magnético; Alumínio",
+        "sn": null,
+        "fabricante": "Guepar",
+        "quantidade": 1,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "SUPORTE, Talha: C/ 1 gancho; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "TALHA, Manual: 2T; 8m; C/ Corrente e Bolsa",
+        "sn": null,
+        "fabricante": "HM-D",
+        "quantidade": 1,
+        "etiqueta": "ESL6B"
+      },
+      {
+        "descricao": "TORRE, Box Truss: 155x30x30cm; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6B"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "ESL6C",
+    "nome_caixa": "BOLSA, P/ Torre Truss: Line Array",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÃO FRANCESA, Truss Tubular: P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6C"
+      },
+      {
+        "descricao": "TORRE, Box Truss: 305x30x30cm; C/ 4 Emenda Truss; C/ 8 Trava C/ Cupilha; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6C"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "ESL6D",
+    "nome_caixa": "BOLSA, P/ Torre Truss: Line Array",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÃO FRANCESA, Truss Tubular: P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6D"
+      },
+      {
+        "descricao": "TORRE, Box Truss: 305x30x30cm; C/ 4 Emenda Truss; C/ 8 Trava C/ Cupilha; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6D"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "ESL6E",
+    "nome_caixa": "BOLSA, P/ Torre Truss: Line Array",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÃO FRANCESA, Truss Tubular: P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6E"
+      },
+      {
+        "descricao": "TORRE, Box Truss: 305x30x30cm; C/ 4 Emenda Truss; C/ 8 Trava C/ Cupilha; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6E"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "ESL6F",
+    "nome_caixa": "BOLSA, P/ Torre Truss: Line Array",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÃO FRANCESA, Truss Tubular: P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6F"
+      },
+      {
+        "descricao": "TORRE, Box Truss: 305x30x30cm; C/ 4 Emenda Truss; C/ 8 Trava C/ Cupilha; P/ Line Array",
+        "sn": null,
+        "fabricante": "Tech Team",
+        "quantidade": 1,
+        "etiqueta": "ESL6F"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "EST15A",
+    "nome_caixa": "BOX TRUSS, Kit: Palete com estrutura",
+    "fabricante_caixa": "Armatic",
+    "itens": [
+      {
+        "descricao": "CUBO, Dobradiça",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 2,
+        "etiqueta": "EST15A"
+      },
+      {
+        "descricao": "TORRE, Box Truss: 130x30x30cm",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 14,
+        "etiqueta": "EST15A"
+      },
+      {
+        "descricao": "TORRE, Box Truss: 130x30x30cm; C/ 1 Face lateral",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 2,
+        "etiqueta": "EST15A"
+      },
+      {
+        "descricao": "VIGA, Box Truss: 130x30x50cm; C/ 1 Face Lateral",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 2,
+        "etiqueta": "EST15A"
+      },
+      {
+        "descricao": "VIGA, Box Truss: 130x30x50cm; C/ 2 Face Lateral",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 2,
+        "etiqueta": "EST15A"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "EST15B",
+    "nome_caixa": "CASE, Baú: Com rodas; 170x91x160cm",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "BALDE, Kit: 1 x bolsa; 1 x manilha; 1 x talha; Metálico",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "EST15BD"
+      },
+      {
+        "descricao": "BOLSA, Proteger: P/ Talha",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 1,
+        "etiqueta": "EST15BD"
+      },
+      {
+        "descricao": "MANILHA, Estrutura: Reta; Forma em \"U\"; Aço; Pequena",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 1,
+        "etiqueta": "EST15BD"
+      },
+      {
+        "descricao": "TALHA, Manual: 1T; 8m; C/ Corrente",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 1,
+        "etiqueta": "EST15BD"
+      },
+      {
+        "descricao": "BALDE, Kit: 1 x bolsa; 1 x manilha; 1 x talha; Metálico",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "EST15BE"
+      },
+      {
+        "descricao": "BOLSA, Proteger: P/ Talha",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 1,
+        "etiqueta": "EST15BE"
+      },
+      {
+        "descricao": "MANILHA, Estrutura: Reta; Forma em \"U\"; Aço; Pequena",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 1,
+        "etiqueta": "EST15BE"
+      },
+      {
+        "descricao": "TALHA, Manual: 1T; 8m; C/ Corrente",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 1,
+        "etiqueta": "EST15BE"
+      },
+      {
+        "descricao": "BALDE, Kit: 10 x cintas sling 200cm; 4 cintas sling 90cm; 12 x manilhas; Metálico",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "EST15BA"
+      },
+      {
+        "descricao": "CINTA, Sling: 1ton, 200cm; Roxa",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 10,
+        "etiqueta": "EST15BA"
+      },
+      {
+        "descricao": "CINTA, Sling: 2ton, 90cm; Verde",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 4,
+        "etiqueta": "EST15BA"
+      },
+      {
+        "descricao": "MANILHA, Estrutura: Reta; Forma em \"U\"; Aço; Grande",
+        "sn": null,
+        "fabricante": "Frati",
+        "quantidade": 10,
+        "etiqueta": "EST15BA"
+      },
+      {
+        "descricao": "BLOCO, Truss: Diferencial; 15x30x30cm",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 1,
+        "etiqueta": "EST15B"
+      },
+      {
+        "descricao": "CHAPA, Alumínio: Band-aid; Conexão de Estrutura Truss",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 6,
+        "etiqueta": "EST15B"
+      },
+      {
+        "descricao": "GUINCHO, Manual (G4): Zincado, 1000kg; C/ Cabo de Aço de 5,9m e Gancho",
+        "sn": null,
+        "fabricante": "Famit",
+        "quantidade": 2,
+        "etiqueta": "EST15B"
+      },
+      {
+        "descricao": "GUINCHO, Suporte",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 1,
+        "etiqueta": "EST15B"
+      },
+      {
+        "descricao": "HANGING BAR, Estrutura: P/ Painel LED Dicolor Série I",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 4,
+        "etiqueta": "EST15B"
+      },
+      {
+        "descricao": "MALETA, Ferramentas: 5 gavetas",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "EST15BB"
+      },
+      {
+        "descricao": "CHAVE, Catracada: P/ montagem estrutura",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "EST15BB"
+      },
+      {
+        "descricao": "CHAVE, Combinada: 15/16\"",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "EST15BB"
+      },
+      {
+        "descricao": "CHAVE, Combinada: 9/16\"",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "EST15BB"
+      },
+      {
+        "descricao": "PARAFUSOS, Kit: 1 parafuso sextavado 16 cm; 1 porca e 2 arruelas",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 6,
+        "etiqueta": "EST15BB"
+      },
+      {
+        "descricao": "PARAFUSOS, Kit: 1 parafuso sextavado 5 cm; 1 porca e 2 arruelas",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 65,
+        "etiqueta": "EST15BB"
+      },
+      {
+        "descricao": "SOQUETE, Extensão: 1/2\"",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "EST15BB"
+      },
+      {
+        "descricao": "SOQUETE: 15/16\"",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "EST15BB"
+      },
+      {
+        "descricao": "MALETA, Ferramentas: 5 gavetas",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "EST15BC"
+      },
+      {
+        "descricao": "CHAVE, Catracada: P/ montagem estrutura",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "EST15BC"
+      },
+      {
+        "descricao": "CHAVE, Combinada: 15/16\"",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "EST15BC"
+      },
+      {
+        "descricao": "CHAVE, Combinada: 9/16\"",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "EST15BC"
+      },
+      {
+        "descricao": "PARAFUSOS, Kit: 1 parafuso sextavado 5 cm; 1 porca e 2 arruelas",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 70,
+        "etiqueta": "EST15BC"
+      },
+      {
+        "descricao": "SOQUETE, Extensão: 1/2\"",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "EST15BC"
+      },
+      {
+        "descricao": "SOQUETE: 15/16\"",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "EST15BC"
+      },
+      {
+        "descricao": "MÃO FRANCESA, Tubular: P/ Estrutura Truss",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 6,
+        "etiqueta": "EST15B"
+      },
+      {
+        "descricao": "SLEEVE, Estrutura: P/ Box Truss; C/ Olhal Lateral",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 2,
+        "etiqueta": "EST15B"
+      },
+      {
+        "descricao": "SUPORTE, Talha",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 2,
+        "etiqueta": "EST15B"
+      },
+      {
+        "descricao": "TALHA, Elevação (622B): 1T; 5m; C/ Corrente; Manual",
+        "sn": null,
+        "fabricante": "Yale",
+        "quantidade": 1,
+        "etiqueta": "EST15B"
+      },
+      {
+        "descricao": "TORRE, Box Truss: 50x30x30cm",
+        "sn": null,
+        "fabricante": "Armatic",
+        "quantidade": 2,
+        "etiqueta": "EST15B"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "KAV15",
+    "nome_caixa": "CASE, Baú: Com rodas; 133x83x85cm",
+    "fabricante_caixa": "Capcase",
+    "itens": [
+      {
+        "descricao": "AUDIODESCRIPÇÃO, Kit: 1 x transmissor; 5 x receptores; 1 x antena; Cabos",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "KAV15C"
+      },
+      {
+        "descricao": "ANTENA, Transmissor FM (NK001): 72 a 76 MHz",
+        "sn": null,
+        "fabricante": "Telenik",
+        "quantidade": 1,
+        "etiqueta": "KAV15C"
+      },
+      {
+        "descricao": "CABO, Áudio: 10m; XLR M/F",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "KAV15C"
+      },
+      {
+        "descricao": "CASE, Maleta (VD 6002): 34x34x13cm",
+        "sn": null,
+        "fabricante": "Vonder",
+        "quantidade": 1,
+        "etiqueta": "KAV15C"
+      },
+      {
+        "descricao": "FONTE, Transmissor (ZX-1220): 12V; 2A; P4",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "KAV15C"
+      },
+      {
+        "descricao": "RECEPTOR, FM (HRD-102): De bolso; 60-108MHz",
+        "sn": null,
+        "fabricante": "Shenzhen Hanrongda Electronic",
+        "quantidade": 5,
+        "etiqueta": "KAV15C"
+      },
+      {
+        "descricao": "TRANSMISSOR, FM (NK 001): 72 a 76 MHz; Entradas de áudio L/R em XLR fêmea",
+        "sn": "NK001-0137",
+        "fabricante": "Telenick",
+        "quantidade": 1,
+        "etiqueta": "KAV15C"
+      },
+      {
+        "descricao": "BOLSA, P/ Tripé 161MK2B: Preta",
+        "sn": null,
+        "fabricante": "Optisom",
+        "quantidade": 1,
+        "etiqueta": "TRP15"
+      },
+      {
+        "descricao": "TRIPÉ, Câmera (161MK2B): 2,60m",
+        "sn": null,
+        "fabricante": "Manfrotto",
+        "quantidade": 1,
+        "etiqueta": "TRP15"
+      },
+      {
+        "descricao": "CABO, Áudio: 35m; RCA",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 2,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Áudio: 50m; RCA",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 2,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Áudio: 50m; XLR M/F",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 2,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Energia: 15m; Extensão; 2P+T; 10A",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Energia: 30m; 3x2,5mm²; Powercon",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Energia: 5m; Prolongador; 2P+T; 10A",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Rede: 15m; RJ45; Conexão de sinal",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Rede: 30m; RJ45; Conexão de sinal",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Vídeo: 25m; SDI; RG-6",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 2,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Vídeo: 35m; SDI; RG-6",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 2,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CABO, Vídeo: 50m; SDI; RG-6",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "CASE, Maleta (VD 6002): 34x34x13cm",
+        "sn": null,
+        "fabricante": "Vonder",
+        "quantidade": 1,
+        "etiqueta": "KAV15A"
+      },
+      {
+        "descricao": "CABO, HDMI: 1,8m",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 3,
+        "etiqueta": "KAV15A"
+      },
+      {
+        "descricao": "CABO, HDMI: 3m",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "KAV15A"
+      },
+      {
+        "descricao": "CABO, Vídeo: 3m; SDI; RG-6",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 5,
+        "etiqueta": "KAV15A"
+      },
+      {
+        "descricao": "CONECTOR, Emenda: BNC; F/F",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "KAV15A"
+      },
+      {
+        "descricao": "CONVERSOR, Vídeo (T-726): SDI para HDMI; 1 HDMI out; 1 SDI in; 1 SDI loop",
+        "sn": null,
+        "fabricante": "Shenzhen Shunxun Electronics",
+        "quantidade": 3,
+        "etiqueta": "KAV15A"
+      },
+      {
+        "descricao": "FONTE, Energia (FJ-SW12 ou FJ-SW11): P/ Conversor Vídeo Genérico; 5V",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 3,
+        "etiqueta": "KAV15A"
+      },
+      {
+        "descricao": "CASE, Maleta: Com alça; 58x42.5x12cm",
+        "sn": null,
+        "fabricante": "Capcase",
+        "quantidade": 1,
+        "etiqueta": "NOT15"
+      },
+      {
+        "descricao": "CABO, Energia: 1,8m; AC; Padrão NBR",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "NOT15"
+      },
+      {
+        "descricao": "CABO, HDMI: 1,8m",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "NOT15"
+      },
+      {
+        "descricao": "FONTE, Energia (HSTNN-CA40): P/ Notebook HP",
+        "sn": null,
+        "fabricante": "HP",
+        "quantidade": 2,
+        "etiqueta": "NOT15"
+      },
+      {
+        "descricao": "INTERFACE, Áudio (UCA222): Duas entradas e saídas mono analógicas; Alimentação via USB",
+        "sn": null,
+        "fabricante": "Behringer",
+        "quantidade": 2,
+        "etiqueta": "NOT15"
+      },
+      {
+        "descricao": "NOTEBOOK, Vídeo (ProBook 440 G10): 2 USB; 1 HDMI; 14\"; 2 USB-C; i5 processador; Teclado português do Brasil",
+        "sn": "5CD34353PJ",
+        "fabricante": "HP",
+        "quantidade": 1,
+        "etiqueta": "NOT15B"
+      },
+      {
+        "descricao": "NOTEBOOK, Vídeo (ProBook 440 G10): 2 USB; 1 HDMI; 14\"; 2 USB-C; i5 processador; Teclado português do Brasil",
+        "sn": "5CD34353QK",
+        "fabricante": "HP",
+        "quantidade": 1,
+        "etiqueta": "NOT15A"
+      },
+      {
+        "descricao": "CASE, Pelican (1560): Preta",
+        "sn": null,
+        "fabricante": "Pelican",
+        "quantidade": 1,
+        "etiqueta": "CAM15"
+      },
+      {
+        "descricao": "CABO, Energia: 1,8m; AC; Padrão NBR",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "CAM15"
+      },
+      {
+        "descricao": "CABO, Energia: Tipo 8; NBR; 2 pinos",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 3,
+        "etiqueta": "CAM15"
+      },
+      {
+        "descricao": "CABO, Rede: 1,3m; RJ45; Patch-cord",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "CAM15"
+      },
+      {
+        "descricao": "CÂMERA, PTZ (AW-HE40SKP): Full HD; Preta",
+        "sn": null,
+        "fabricante": "Panasonic",
+        "quantidade": 1,
+        "etiqueta": "CAM15A"
+      },
+      {
+        "descricao": "CÂMERA, PTZ (AW-HE40SKP): Full HD; Preta",
+        "sn": null,
+        "fabricante": "Panasonic",
+        "quantidade": 1,
+        "etiqueta": "CAM15B"
+      },
+      {
+        "descricao": "CONTROLADORA, Câmera PTZ (AW-RP50)",
+        "sn": null,
+        "fabricante": "Panasonic",
+        "quantidade": 1,
+        "etiqueta": "CAM15"
+      },
+      {
+        "descricao": "FONTE, Energia (SAE0011): P/ Câmera ou Controladora",
+        "sn": null,
+        "fabricante": "Panasonic",
+        "quantidade": 3,
+        "etiqueta": "CAM15"
+      },
+      {
+        "descricao": "CASE, Rack: 4U; 53,5x57x21cm",
+        "sn": null,
+        "fabricante": "Capcase",
+        "quantidade": 1,
+        "etiqueta": "SWI15"
+      },
+      {
+        "descricao": "SWITCH, Rede (TPE-TG80g): GREENnet; PoE; Gigabit",
+        "sn": null,
+        "fabricante": "TRENDnet",
+        "quantidade": 1,
+        "etiqueta": "SWI15"
+      },
+      {
+        "descricao": "SWITCHER, Vídeo (AW-HS50N): HD; SDI",
+        "sn": null,
+        "fabricante": "Panasonic",
+        "quantidade": 1,
+        "etiqueta": "SWI15"
+      },
+      {
+        "descricao": "CASE, Tsunami (333517): Preta",
+        "sn": null,
+        "fabricante": "Tsunami",
+        "quantidade": 1,
+        "etiqueta": "INT15"
+      },
+      {
+        "descricao": "BELTPACK, Intercom (BP-1002): 1 Canal; XLR",
+        "sn": null,
+        "fabricante": "RTS",
+        "quantidade": 2,
+        "etiqueta": "INT15"
+      },
+      {
+        "descricao": "CABO, Áudio: 0,5m; XLR M/F",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "INT15"
+      },
+      {
+        "descricao": "CABO, Áudio: 3m; XLR M/F",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "INT15"
+      },
+      {
+        "descricao": "CABO, Energia: 1,8m; AC; Padrão NBR",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "INT15"
+      },
+      {
+        "descricao": "FONTE, Intercom (PS-2001L): 24VDC; 2 canais",
+        "sn": null,
+        "fabricante": "Telex",
+        "quantidade": 1,
+        "etiqueta": "INT15"
+      },
+      {
+        "descricao": "HEADSET, Intercom (PH-88): XLR 4-pin",
+        "sn": null,
+        "fabricante": "RTS",
+        "quantidade": 2,
+        "etiqueta": "INT15"
+      },
+      {
+        "descricao": "RÉGUA, Intercom: 5 XLR M; 1 XLR F",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "INT15"
+      },
+      {
+        "descricao": "MONITOR, Vídeo (24MT47D): 24\"; 1 HDMI",
+        "sn": null,
+        "fabricante": "LG",
+        "quantidade": 1,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "MONITOR, Vídeo (42LY340C): 42\"; 1 HDMI Com suporte",
+        "sn": null,
+        "fabricante": "LG",
+        "quantidade": 1,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "RÉGUA, Energia (PS1.7): 10A; 6 tomadas; C/ disjuntor",
+        "sn": null,
+        "fabricante": "Pentacústica",
+        "quantidade": 1,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "RÉGUA, Energia: 8 tomadas; NBR",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "KAV15"
+      },
+      {
+        "descricao": "SACO: P/ acessórios do monitor de kit",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "KAV15B"
+      },
+      {
+        "descricao": "BASE, Suporte (24MT47D): P/ Monitor",
+        "sn": null,
+        "fabricante": "LG",
+        "quantidade": 1,
+        "etiqueta": "KAV15B"
+      },
+      {
+        "descricao": "CABO, Energia: Tipo 8 + Terra, NBR, 3 Pinos",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "KAV15B"
+      },
+      {
+        "descricao": "CONTROLE, Remoto: P/ Monitor LG",
+        "sn": null,
+        "fabricante": "LG",
+        "quantidade": 1,
+        "etiqueta": "KAV15B"
+      },
+      {
+        "descricao": "FONTE, Energia (LCAP16A-B): Monitor; 19V; 1.7A",
+        "sn": null,
+        "fabricante": "LG",
+        "quantidade": 1,
+        "etiqueta": "KAV15B"
+      },
+      {
+        "descricao": "STREAM, Kit: 2 x notebook; 2 x capturadoras; Cabos",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "STR15"
+      },
+      {
+        "descricao": "CABO, Energia: 1,8m; AC; Padrão NBR",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "STR15"
+      },
+      {
+        "descricao": "CABO, Vídeo: 1m; USB para USB",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "STR15"
+      },
+      {
+        "descricao": "CABO, Vídeo: 1m; USB-B para USB; Ponta quadrada",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "STR15"
+      },
+      {
+        "descricao": "CAPTURA, Vídeo (ezcap262): SDI para USB 3.0; Resolução máxima 1080p/60 fps",
+        "sn": null,
+        "fabricante": "Ezcap",
+        "quantidade": 1,
+        "etiqueta": "STR15"
+      },
+      {
+        "descricao": "CAPTURA, Vídeo: SDI para USB 3.0",
+        "sn": null,
+        "fabricante": "NEO iD",
+        "quantidade": 1,
+        "etiqueta": "STR15"
+      },
+      {
+        "descricao": "CASE, Maleta (MIV 545): 54x42x12cm; Anti-impacto",
+        "sn": null,
+        "fabricante": "Vonder",
+        "quantidade": 1,
+        "etiqueta": "STR15"
+      },
+      {
+        "descricao": "FONTE, Energia (TPN-LA19): P/ Notebook HP; 45W",
+        "sn": null,
+        "fabricante": "HP",
+        "quantidade": 2,
+        "etiqueta": "STR15"
+      },
+      {
+        "descricao": "NOTEBOOK, Vídeo (ProBook 440 G10): 2 USB; 1 HDMI; 14\"; 2 USB-C; i5 processador; Teclado português do Brasil",
+        "sn": "5CD34353P1",
+        "fabricante": "HP",
+        "quantidade": 1,
+        "etiqueta": "STR15B"
+      },
+      {
+        "descricao": "NOTEBOOK, Vídeo (ProBook 440 G10): 2 USB; 1 HDMI; 14\"; 2 USB-C; i5 processador; Teclado português do Brasil",
+        "sn": "5CD34353QF",
+        "fabricante": "HP",
+        "quantidade": 1,
+        "etiqueta": "STR15A"
+      },
+      {
+        "descricao": "SUPORTE, P/ Monitor: Tomate (MT08-44F); C/ Pedestal",
+        "sn": null,
+        "fabricante": "Tomate",
+        "quantidade": 1,
+        "etiqueta": "KAV15"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15A",
+    "nome_caixa": "CASE, Baú: P/ Módulo Led Dicolor Série I",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "CADEADO, Seguro: Abertura por combinação numérica",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LED15A"
+      },
+      {
+        "descricao": "CHAVEIRO, Kit: 2 x chaves; 1 x chaveiro",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LED15A"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15A1"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15A2"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15A3"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15A4"
+      },
+      {
+        "descricao": "REPOSIÇÃO, Kit: P/ Módulo Led Dicolor I-641 Indoor",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LED15A"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15B",
+    "nome_caixa": "CASE, Baú: P/ Módulo Led Dicolor Série I",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15B1"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15B2"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15B3"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15B4"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15B5"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15B6"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15C",
+    "nome_caixa": "CASE, Baú: P/ Módulo Led Dicolor Série I",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15C1"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15C2"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15C3"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15C4"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15C5"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15C6"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15D",
+    "nome_caixa": "CASE, Baú: P/ Módulo Led Dicolor Série I",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15D1"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15D2"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15D3"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15D4"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15D5"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15D6"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15E",
+    "nome_caixa": "CASE, Baú: P/ Módulo Led Dicolor Série I",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15E1"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15E2"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15E3"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15E4"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15E5"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15E6"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15F",
+    "nome_caixa": "CASE, Baú: P/ Módulo Led Dicolor Série I",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15F1"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15F2"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15F3"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15F4"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15F5"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15F6"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15G",
+    "nome_caixa": "CASE, Baú: P/ Módulo Led Dicolor Série I",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15G1"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15G2"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15G3"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15G4"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15G5"
+      },
+      {
+        "descricao": "MÓDULO, LED (I-641): Indoor; 64x64cm; P6.4mm",
+        "sn": null,
+        "fabricante": "Dicolor",
+        "quantidade": 1,
+        "etiqueta": "LED15G6"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15H",
+    "nome_caixa": "CASE, Baú: Com rodas; Sem divisórias",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "CABO, Aterramento: 30m; 6mm²; Ponta aberta",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LED15H"
+      },
+      {
+        "descricao": "CABO, Aterramento: 3m; 6mm²; Powercon/algema",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LED15H"
+      },
+      {
+        "descricao": "CABO, Energia: 30m; 10mm2; Steck 63A M/F",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LED15H"
+      },
+      {
+        "descricao": "CABO, Energia: 5m; C/ Disjuntor 63A; 10mm²; Steck 63A F; Ponta aberta",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LED15H"
+      },
+      {
+        "descricao": "CABO, Energia: 70m; 10mm²; Steck 63A M/F",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LED15H"
+      },
+      {
+        "descricao": "CABO, Energia: Powercon; P/ Painel LED Dicolor",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 9,
+        "etiqueta": "LED15H"
+      },
+      {
+        "descricao": "CABO, Rede: 50m; RJ45 e RJ45 IP65; Conexão de sinal",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 3,
+        "etiqueta": "LED15H"
+      },
+      {
+        "descricao": "CABO, Rede: RJ45; Interligação; P/ Painel LED Dicolor",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 41,
+        "etiqueta": "LED15H"
+      },
+      {
+        "descricao": "CASE, Rack: 2U; 50x55x14cm",
+        "sn": null,
+        "fabricante": "Capcase",
+        "quantidade": 1,
+        "etiqueta": "LED15HA"
+      },
+      {
+        "descricao": "CABO, Vídeo: 1m; SDI; RG-6",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LED15HA"
+      },
+      {
+        "descricao": "CABO, Vídeo: 1m; USB-B para USB; Ponta quadrada",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LED15HA"
+      },
+      {
+        "descricao": "PROCESSADOR, Vídeo (510CS): P/ Painel de LED Dicolor",
+        "sn": null,
+        "fabricante": "Magnimage",
+        "quantidade": 1,
+        "etiqueta": "LED15HA"
+      },
+      {
+        "descricao": "RACK, Energia: P/ Painel de LED Dicolor Série I",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LED15H"
+      },
+      {
+        "descricao": "RÉGUA, Energia: 5m; 6 tomadas NBR",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "LED15H"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15I",
+    "nome_caixa": "CASE, Baú: 133x146x27,5cm; Com rodas, Elevatório",
+    "fabricante_caixa": "Capcase",
+    "itens": [
+      {
+        "descricao": "CABO, Energia: Tipo 8; NBR; 2 pinos",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LED15I"
+      },
+      {
+        "descricao": "CONTROLE, Remoto: P/ Monitor Baas & Kuhn",
+        "sn": null,
+        "fabricante": "Baas & Kuhn",
+        "quantidade": 1,
+        "etiqueta": "LED15I"
+      },
+      {
+        "descricao": "MONITOR, Vídeo (MUDV5561Y-34580-SDI): 55\"; 1 SDI in; 1 SDI out; 2 HDMI in",
+        "sn": null,
+        "fabricante": "Baas & Kuhn",
+        "quantidade": 1,
+        "etiqueta": "LED15I"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15J",
+    "nome_caixa": "CASE, Baú: 133x146x27,5cm; Com rodas, Elevatório",
+    "fabricante_caixa": "Capcase",
+    "itens": [
+      {
+        "descricao": "CABO, Energia: Tipo 8; NBR; 2 pinos",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LED15J"
+      },
+      {
+        "descricao": "CONTROLE, Remoto: P/ Monitor Baas & Kuhn",
+        "sn": null,
+        "fabricante": "Baas & Kuhn",
+        "quantidade": 1,
+        "etiqueta": "LED15J"
+      },
+      {
+        "descricao": "MONITOR, Vídeo (MUDV5561Y-34580-SDI): 55\"; 1 SDI in; 1 SDI out; 2 HDMI in",
+        "sn": null,
+        "fabricante": "Baas & Kuhn",
+        "quantidade": 1,
+        "etiqueta": "LED15J"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LED15K",
+    "nome_caixa": "CASE, Baú: P/ 3 Monitores 43\"",
+    "fabricante_caixa": "Capcase",
+    "itens": [
+      {
+        "descricao": "CABO, Energia: 15m; Extensão; 2P+T; 10A",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "CABO, Energia: 20m; 3x2,5mm²; Powercon",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "CABO, Energia: 5m; Powercon; 3x2,5mm²",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "CABO, Energia: 5m; Prolongador; 2P+T; 10A",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "CABO, Energia: 70m 3x1.5mm²; Powercon",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "CABO, Energia: Tipo 8; NBR; 2 pinos",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 3,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "CABO, Vídeo: 25m; SDI; RG-6",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 2,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "CABO, Vídeo: 50m; SDI; RG-6",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 4,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "CONTROLE, Remoto: P/ Monitor Baas & Kuhn",
+        "sn": null,
+        "fabricante": "Baas & Kuhn",
+        "quantidade": 3,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "MONITOR, Vídeo (MUDV43711Y-36832-SDI): 43\"",
+        "sn": null,
+        "fabricante": "Baas & Kuhn",
+        "quantidade": 3,
+        "etiqueta": "LED15K"
+      },
+      {
+        "descricao": "RÉGUA, Energia (PSF-4): 20A; 4 tomadas; Com conexões do tipo Powercon",
+        "sn": null,
+        "fabricante": "Pentacústica",
+        "quantidade": 3,
+        "etiqueta": "LED15K"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6A",
+    "nome_caixa": "ÁUDIO, (Nacional): Rack; Baú de cabos",
+    "fabricante_caixa": "LBD BRA",
+    "itens": [
+      {
+        "descricao": "AMPLIFICADOR, Áudio (NA2650/70): 2 canais; Digital; Nano; 70V; Com cabo de energia",
+        "sn": null,
+        "fabricante": "Next Pro",
+        "quantidade": 1,
+        "etiqueta": "LIN6A"
+      },
+      {
+        "descricao": "DISTRIBUIDOR, Energia (PS1.4): Powercon",
+        "sn": null,
+        "fabricante": "Pentacústica",
+        "quantidade": 1,
+        "etiqueta": "LIN6A"
+      },
+      {
+        "descricao": "GERENCIADOR, Energia (PM1.3)",
+        "sn": null,
+        "fabricante": "Pentacústica",
+        "quantidade": 1,
+        "etiqueta": "LIN6A"
+      },
+      {
+        "descricao": "MESA, Áudio (MG16): 16 canais",
+        "sn": null,
+        "fabricante": "Yamaha",
+        "quantidade": 1,
+        "etiqueta": "LIN6A"
+      },
+      {
+        "descricao": "PAINEL, Para Rack 19\": 2 Speakon F; 6 XLR M",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LIN6A"
+      },
+      {
+        "descricao": "PAINEL, Para Rack 19\": 8 XLR F; 4 RCA F",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LIN6A"
+      },
+      {
+        "descricao": "PROCESSADOR, Áudio (DLM408 Plus): Digital; 4 Entradas; 8 Saídas",
+        "sn": null,
+        "fabricante": "Topp Pro",
+        "quantidade": 1,
+        "etiqueta": "LIN6A"
+      },
+      {
+        "descricao": "RÉGUA, Energia (PS1.7): 10A; 6 tomadas; C/ disjuntor",
+        "sn": null,
+        "fabricante": "Pentacústica",
+        "quantidade": 2,
+        "etiqueta": "LIN6A"
+      },
+      {
+        "descricao": "TRANSMISSOR, FM (NK 001): 72 a 76 MHz; Entradas de áudio L/R em XLR fêmea",
+        "sn": null,
+        "fabricante": "Telenick",
+        "quantidade": 1,
+        "etiqueta": "LFM6"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6B",
+    "nome_caixa": "CASE, Baú: Com rodas; 109x68x76 cm",
+    "fabricante_caixa": "Genérico",
+    "itens": [
+      {
+        "descricao": "CABO, Áudio: 10m; XLR M/F",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 7,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Áudio: 1m; Speakon; 12 AWG; Preto",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 4,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Áudio: 25m; Speakon; 12 AWG; Preto",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 2,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Áudio: 50m; Speakon; 12 AWG; Preto",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 2,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Áudio: 50m; XLR M/F",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 5,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Energia: 30m; 3x2,5mm²; Powercon",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Energia: 50m; 3x2,5mm²; Powercon; C/ Aterramento",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Energia: 50m; 4mm2; Steck 32A M/F",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 1,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Energia: 50m; Powercon; 3x2,5mm2",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 2,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Energia: 5m; 4mm2; Steck 32A F; Steck 32A M",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CABO, Energia: 5m; C/ Disjuntor 32A; 4mm²; Steck 32A F; Ponta aberta",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CADEADO, Seguro: Abertura por combinação numérica",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CAIXA ACÚSTICA (SPK08FT): 70V",
+        "sn": null,
+        "fabricante": "Seikaku",
+        "quantidade": 2,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "CASE, Maleta: Com alça; 69x37x11cm",
+        "sn": null,
+        "fabricante": "Capcase",
+        "quantidade": 1,
+        "etiqueta": "LIN6BA"
+      },
+      {
+        "descricao": "DECIBELÍMETRO, Digital (DEC-500)",
+        "sn": null,
+        "fabricante": "Instrutherm",
+        "quantidade": 1,
+        "etiqueta": "LIN6BA"
+      },
+      {
+        "descricao": "MICROFONE, Dinâmico (XM8500): Cardióide",
+        "sn": null,
+        "fabricante": "Behringer",
+        "quantidade": 5,
+        "etiqueta": "LIN6BA"
+      },
+      {
+        "descricao": "CHAVEIRO, Kit: 2 x chaves; 1 x chaveiro",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "DISTRIBUIDOR, Energia (PSG-4x20 PC): 4 tomadas Powercon; Disjuntor Bipolar 20A; 220V",
+        "sn": null,
+        "fabricante": "Pentacústica",
+        "quantidade": 2,
+        "etiqueta": "LIN6B"
+      },
+      {
+        "descricao": "MALETA, Ferramentas (CF40): 30,5x15,5x11,5cm; Sem divisórias; Plástica",
+        "sn": null,
+        "fabricante": "São Bernardo",
+        "quantidade": 1,
+        "etiqueta": "LIN6BB"
+      },
+      {
+        "descricao": "CABO, Áudio: 1m; P2; 2 x RCA",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "LIN6BB"
+      },
+      {
+        "descricao": "CHAVE, Combinada: 17mm",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 2,
+        "etiqueta": "LIN6BB"
+      },
+      {
+        "descricao": "EMENDA, Speakon: Fêmea-Fêmea",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LIN6BB"
+      },
+      {
+        "descricao": "RÉGUA, Energia (PSF-4): 20A; 4 tomadas; Com conexões do tipo Powercon",
+        "sn": null,
+        "fabricante": "Pentacústica",
+        "quantidade": 1,
+        "etiqueta": "LIN6BB"
+      },
+      {
+        "descricao": "MEDUSA, XLR: 6 Vias; 40m",
+        "sn": null,
+        "fabricante": "Genérico",
+        "quantidade": 1,
+        "etiqueta": "LIN6B"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6C",
+    "nome_caixa": "CASE: Com rodas, P/ Line Array APX28HA",
+    "fabricante_caixa": "TOPP PRO",
+    "itens": [
+      {
+        "descricao": "CABO, Áudio: 1,8m; XLR M/F",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 9,
+        "etiqueta": "LIN6C"
+      },
+      {
+        "descricao": "CABO, Energia: 1,8m; Powercon",
+        "sn": null,
+        "fabricante": "Wireconex",
+        "quantidade": 9,
+        "etiqueta": "LIN6C"
+      },
+      {
+        "descricao": "CAIXA ACÚSTICA, Line Array (APX28HA): Ativa",
+        "sn": null,
+        "fabricante": "Mark Audio",
+        "quantidade": 4,
+        "etiqueta": "LIN6C"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6D",
+    "nome_caixa": "CASE: Com rodas, P/ Line Array APX28HA",
+    "fabricante_caixa": "TOPP PRO",
+    "itens": [
+      {
+        "descricao": "CABO, Áudio: 1,8m; XLR M/F",
+        "sn": null,
+        "fabricante": "LBD BRA",
+        "quantidade": 9,
+        "etiqueta": "LIN6D"
+      },
+      {
+        "descricao": "CABO, Energia: 1,8m; Powercon",
+        "sn": null,
+        "fabricante": "Wireconex",
+        "quantidade": 9,
+        "etiqueta": "LIN6D"
+      },
+      {
+        "descricao": "CAIXA ACÚSTICA, Line Array (APX28HA): Ativa",
+        "sn": null,
+        "fabricante": "Mark Audio",
+        "quantidade": 4,
+        "etiqueta": "LIN6D"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6E",
+    "nome_caixa": "CASE: Com rodas, P/ Line Array APX28HA",
+    "fabricante_caixa": "TOPP PRO",
+    "itens": [
+      {
+        "descricao": "CAIXA ACÚSTICA, Line Array (APX28HA): Ativa",
+        "sn": null,
+        "fabricante": "Mark Audio",
+        "quantidade": 4,
+        "etiqueta": "LIN6E"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6F",
+    "nome_caixa": "CASE: Com rodas, P/ Line Array APX28HA",
+    "fabricante_caixa": "TOPP PRO",
+    "itens": [
+      {
+        "descricao": "CAIXA ACÚSTICA, Line Array (APX28HA): Ativa",
+        "sn": null,
+        "fabricante": "Mark Audio",
+        "quantidade": 4,
+        "etiqueta": "LIN6F"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6G",
+    "nome_caixa": "CASE: Com rodas, P/ Subwoofer APX18SA",
+    "fabricante_caixa": "TOPP PRO",
+    "itens": [
+      {
+        "descricao": "SUBWOOFER, Line Array (APX 18SA): Ativo",
+        "sn": null,
+        "fabricante": "TOPP PRO",
+        "quantidade": 1,
+        "etiqueta": "LIN6G"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6H",
+    "nome_caixa": "CASE: Com rodas, P/ Subwoofer APX18SA",
+    "fabricante_caixa": "TOPP PRO",
+    "itens": [
+      {
+        "descricao": "SUBWOOFER, Line Array (APX 18SA): Ativo",
+        "sn": null,
+        "fabricante": "TOPP PRO",
+        "quantidade": 1,
+        "etiqueta": "LIN6H"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6I",
+    "nome_caixa": "ESTRUTURA DE ANCORAGEM PARA LINE ARRAY, Kit: 1 x estrutura de ancoragem",
+    "fabricante_caixa": "LBD BRA",
+    "itens": [
+      {
+        "descricao": "CASE, Baú (Rigging frame): 80.5x80.5x24cm; P/ estrutura de ancoragem com arranjo em linha",
+        "sn": null,
+        "fabricante": "TOPP PRO",
+        "quantidade": 1,
+        "etiqueta": "LIN6I"
+      },
+      {
+        "descricao": "ESTRUTURA DE ANCORAGEM, Suspensa (Rigging frame): 1 x pino de segurança; 4 × manilhas em formato de \"U\"",
+        "sn": null,
+        "fabricante": "TOPP PRO",
+        "quantidade": 1,
+        "etiqueta": "LIN6I"
+      }
+    ]
+  },
+  {
+    "codigo_caixa": "LIN6J",
+    "nome_caixa": "ESTRUTURA DE ANCORAGEM PARA LINE ARRAY, Kit: 1 x estrutura de ancoragem",
+    "fabricante_caixa": "LBD BRA",
+    "itens": [
+      {
+        "descricao": "CASE, Baú (Rigging frame): 80.5x80.5x24cm; P/ estrutura de ancoragem com arranjo em linha",
+        "sn": null,
+        "fabricante": "TOPP PRO",
+        "quantidade": 1,
+        "etiqueta": "LIN6J"
+      },
+      {
+        "descricao": "ESTRUTURA DE ANCORAGEM, Suspensa (Rigging frame): 1 x pino de segurança; 4 × manilhas em formato de \"U\"",
+        "sn": null,
+        "fabricante": "TOPP PRO",
+        "quantidade": 1,
+        "etiqueta": "LIN6J"
+      }
+    ]
+  }
+]

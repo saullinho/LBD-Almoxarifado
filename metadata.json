@@ -1,0 +1,8 @@
+{
+  "name": "2 LBD Almoxarifado",
+  "description": "Aplicativo de conferência de equipamentos e caixas para o Departamento Local de Broadcasting (LBD), substituindo listas em papel com suporte offline, fotos e relatórios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

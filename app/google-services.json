@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642726425214",
+    "project_id": "lbd-almoxarifado",
+    "storage_bucket": "lbd-almoxarifado.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642726425214:android:4dc682f088f53d54131e2f",
+        "android_client_info": {
+          "package_name": "com.aistudio.lbdalmoxarifado"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu5i8MnQDHxBYM-paV_gqZDafsKKqGVbE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
