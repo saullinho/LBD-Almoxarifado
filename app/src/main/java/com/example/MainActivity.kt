@@ -27,6 +27,10 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         PDFBoxResourceLoader.init(applicationContext)
         enableEdgeToEdge()
+        
+        // Auto-copy demo PDF files to the emulated phone's Downloads folder
+        copyPdfAssetsToDownloads(applicationContext)
+
         setContent {
             MyApplicationTheme {
                 val navController = rememberNavController()
@@ -83,6 +87,77 @@ class MainActivity : ComponentActivity() {
                 }
             }
         }
+    }
+
+    private fun copyPdfAssetsToDownloads(context: android.content.Context) {
+        Thread {
+            val assetsToCopy = listOf(
+                "Relatorio_Conferencia_Unificado.pdf",
+                "Relatorio_Grid_Fotos_Organizado.pdf"
+            )
+            var copiedAny = false
+            for (assetName in assetsToCopy) {
+                try {
+                    context.assets.open(assetName).use { inputStream ->
+                        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.Q) {
+                            val projection = arrayOf(android.provider.MediaStore.MediaColumns._ID)
+                            val selection = "${android.provider.MediaStore.MediaColumns.DISPLAY_NAME} = ? AND ${android.provider.MediaStore.MediaColumns.RELATIVE_PATH} = ?"
+                            val selectionArgs = arrayOf(assetName, "${android.os.Environment.DIRECTORY_DOWNLOADS}/")
+                            val cursor = context.contentResolver.query(
+                                android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI,
+                                projection,
+                                selection,
+                                selectionArgs,
+                                null
+                            )
+                            val exists = cursor?.use { it.count > 0 } ?: false
+                            if (exists) {
+                                return@use
+                            }
+
+                            val contentValues = android.content.ContentValues().apply {
+                                put(android.provider.MediaStore.MediaColumns.DISPLAY_NAME, assetName)
+                                put(android.provider.MediaStore.MediaColumns.MIME_TYPE, "application/pdf")
+                                put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, android.os.Environment.DIRECTORY_DOWNLOADS)
+                            }
+                            val resolver = context.contentResolver
+                            val uri = resolver.insert(android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI, contentValues)
+                            if (uri != null) {
+                                resolver.openOutputStream(uri).use { out ->
+                                    if (out != null) {
+                                        inputStream.copyTo(out)
+                                        copiedAny = true
+                                    }
+                                }
+                            }
+                        } else {
+                            val downloadsDir = android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS)
+                            if (!downloadsDir.exists()) {
+                                downloadsDir.mkdirs()
+                            }
+                            val destFile = java.io.File(downloadsDir, assetName)
+                            if (!destFile.exists()) {
+                                destFile.outputStream().use { output ->
+                                    inputStream.copyTo(output)
+                                }
+                                copiedAny = true
+                            }
+                        }
+                    }
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+            }
+            if (copiedAny) {
+                android.os.Handler(android.os.Looper.getMainLooper()).post {
+                    android.widget.Toast.makeText(
+                        context,
+                        "PDFs de teste copiados para a pasta Downloads!",
+                        android.widget.Toast.LENGTH_LONG
+                    ).show()
+                }
+            }
+        }.start()
     }
 }
 

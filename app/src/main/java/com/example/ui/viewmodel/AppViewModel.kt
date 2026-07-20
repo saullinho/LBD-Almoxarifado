@@ -1239,6 +1239,21 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
+    private fun truncateTextToWidth(text: String, font: com.tom_roush.pdfbox.pdmodel.font.PDFont, fontSize: Float, maxWidth: Float): String {
+        val width = getSafeStringWidth(text, font, fontSize)
+        if (width <= maxWidth) return text
+        
+        var temp = text
+        while (temp.length > 3) {
+            temp = temp.dropLast(1)
+            val checkWidth = getSafeStringWidth("$temp...", font, fontSize)
+            if (checkWidth <= maxWidth) {
+                return "$temp..."
+            }
+        }
+        return temp
+    }
+
     private fun wrapText(text: String, font: com.tom_roush.pdfbox.pdmodel.font.PDFont, fontSize: Float, maxWidth: Float): List<String> {
         val words = text.split(" ")
         val lines = mutableListOf<String>()
@@ -2026,43 +2041,16 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
 
             // Step 4: Append evidence photo pages at the end
             if (itemsWithEvidenceToAppend.isNotEmpty()) {
-                var newPage: PDPage? = null
-                var contentStream: PDPageContentStream? = null
-                var currentY = 0f
+                class GridCellInfo(
+                    val caixa: Caixa,
+                    val item: Item,
+                    val photoBase64: String?,
+                    val isPhoto: Boolean
+                )
 
-                fun createPageIfNeeded(caseCode: String) {
-                    if (newPage == null || currentY < 80f) {
-                        contentStream?.close()
-                        newPage = PDPage(PDRectangle.A4)
-                        document.addPage(newPage)
-                        contentStream = PDPageContentStream(document, newPage)
-                        currentY = 780f
-                        
-                        // Header for the appended page
-                        contentStream?.beginText()
-                        contentStream?.setFont(PDType1Font.HELVETICA_BOLD, 18f)
-                        contentStream?.newLineAtOffset(50f, 805f)
-                        contentStream?.showText("Anexo de Evidencias - Case $caseCode")
-                        contentStream?.endText()
-                        
-                        // Draw header line separator
-                        contentStream?.setLineWidth(1f)
-                        contentStream?.moveTo(50f, 795f)
-                        contentStream?.lineTo(545f, 795f)
-                        contentStream?.stroke()
-                    }
-                }
-
-                var appendixProcessed = 0
-                val totalAppendices = itemsWithEvidenceToAppend.size
-
+                val gridCells = mutableListOf<GridCellInfo>()
                 for ((caixa, pair) in itemsWithEvidenceToAppend) {
-                    appendixProcessed++
-                    val progressRatio = 0.85f + 0.12f * (appendixProcessed.toFloat() / Math.max(1, totalAppendices))
-                    pdfExportProgress.value = progressRatio
-                    pdfExportProgressText.value = "Anexando evidências e fotos (${appendixProcessed}/${totalAppendices})..."
-                    val (item, evidence) = pair
-                    
+                    val (item, checkState) = pair
                     val rawPhotos = item.fotos ?: emptyList()
                     val photosList = if (rawPhotos.isEmpty() && !item.fotos.lastOrNull().isNullOrEmpty()) {
                         listOf(item.fotos.lastOrNull())
@@ -2073,115 +2061,183 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
                     val hasPhoto = photosList.isNotEmpty()
                     val hasMovedObs = observationsMovedToEvidence.contains(item.id)
 
-                    if (!hasPhoto && !hasMovedObs) {
-                        continue
-                    }
-                    
-                    createPageIfNeeded(caixa.codigo)
-                    currentY -= 30f
-                    
-                    contentStream?.beginText()
-                    contentStream?.setFont(PDType1Font.HELVETICA_BOLD, 12f)
-                    contentStream?.setNonStrokingColor(0, 0, 0) // Black
-                    contentStream?.newLineAtOffset(50f, currentY)
-                    contentStream?.showText("${item.etiqueta} (${item.descricao.take(20)}...) [ID: ${item.id}]")
-                    contentStream?.endText()
-                    currentY -= 6f
-                    
-                    contentStream?.setLineWidth(0.5f)
-                    contentStream?.setStrokingColor(0, 0, 0)
-                    contentStream?.moveTo(50f, currentY)
-                    contentStream?.lineTo(250f, currentY)
-                    contentStream?.stroke()
-                    currentY -= 12f
-
-                    if (hasMovedObs && !evidence.observacao.isNullOrEmpty()) {
-                        createPageIfNeeded(caixa.codigo)
-                        if (currentY < 120f) {
-                            newPage = null
-                            createPageIfNeeded(caixa.codigo)
-                            currentY -= 30f
-                        }
-                        
-                        val status = evidence.statusObservacao ?: "ok"
-                        val (r, g, b) = when (status.lowercase()) {
-                            "ok" -> Triple(0, 150, 60)
-                            "atencao" -> Triple(230, 140, 0)
-                            "grave", "problema" -> Triple(220, 38, 38)
-                            else -> Triple(0, 0, 0)
-                        }
-
-                        contentStream?.beginText()
-                        contentStream?.setFont(PDType1Font.HELVETICA_OBLIQUE, 10f)
-                        contentStream?.setNonStrokingColor(r, g, b)
-                        contentStream?.newLineAtOffset(50f, currentY)
-                        try {
-                            contentStream?.showText("Obs: ${evidence.observacao}")
-                        } catch (e: Exception) {
-                            try {
-                                contentStream?.showText(stripAccents("Obs: ${evidence.observacao}"))
-                            } catch (ex: Exception) {}
-                        }
-                        contentStream?.endText()
-                        currentY -= 20f
-                    }
-
                     if (hasPhoto) {
-                        for ((photoIndex, photoBase64) in photosList.withIndex()) {
-                            if (photoBase64.isNullOrEmpty()) continue
-                            
-                            val bitmap: Bitmap? = try {
-                                val decodedBytes = android.util.Base64.decode(photoBase64, android.util.Base64.DEFAULT)
-                                BitmapFactory.decodeByteArray(decodedBytes, 0, decodedBytes.size)
-                            } catch (e: Exception) {
-                                null
-                            }
-
-                            if (bitmap != null) {
-                                val pdImage: PDImageXObject? = try {
-                                    JPEGFactory.createFromImage(document, bitmap)
-                                } catch (e: Exception) {
-                                    null
-                                }
-
-                                if (pdImage != null) {
-                                    val imgWidth = pdImage.width.toFloat()
-                                    val imgHeight = pdImage.height.toFloat()
-                                    val aspectRatio = imgWidth / imgHeight
-
-                                    var targetWidth = 400f
-                                    var targetHeight = 400f / aspectRatio
-
-                                    if (targetHeight > 250f) {
-                                        targetHeight = 250f
-                                        targetWidth = 250f * aspectRatio
-                                    }
-
-                                    if (currentY - targetHeight < 50f) {
-                                        newPage = null
-                                        createPageIfNeeded(caixa.codigo)
-                                        currentY -= 30f
-                                        
-                                        contentStream?.beginText()
-                                        contentStream?.setFont(PDType1Font.HELVETICA_BOLD, 10f)
-                                        contentStream?.newLineAtOffset(50f, currentY)
-                                        contentStream?.showText("Fotos do Item: ${item.etiqueta} [ID: ${item.id}] (Foto ${photoIndex + 1} Cont.)")
-                                        contentStream?.endText()
-                                        currentY -= 15f
-                                    }
-
-                                    val startX = 50f + (495f - targetWidth) / 2f
-                                    currentY -= targetHeight
-                                    contentStream?.drawImage(pdImage, startX, currentY, targetWidth, targetHeight)
-                                    currentY -= 15f
-                                }
-                                bitmap.recycle()
+                        for (photo in photosList) {
+                            if (!photo.isNullOrEmpty()) {
+                                gridCells.add(GridCellInfo(caixa, item, photo, true))
                             }
                         }
+                    } else if (hasMovedObs && !checkState.observacao.isNullOrEmpty()) {
+                        gridCells.add(GridCellInfo(caixa, item, null, false))
                     }
-                    currentY -= 10f
                 }
-                contentStream?.close()
+
+                if (gridCells.isNotEmpty()) {
+                    val groupedCells = gridCells.groupBy { it.caixa.codigo }
+                    var appendixProcessed = 0
+                    val totalAppendices = gridCells.size
+
+                    for ((caseCodigo, cellsInCase) in groupedCells) {
+                        val numItems = cellsInCase.size
+                        val itemsPerPage = 32
+                        val numPagesForCase = Math.ceil(numItems.toDouble() / itemsPerPage).toInt()
+
+                        for (pIdx in 0 until numPagesForCase) {
+                            val page = PDPage(PDRectangle.A4)
+                            document.addPage(page)
+                            val contentStream = PDPageContentStream(document, page)
+
+                            val height = PDRectangle.A4.height
+                            val width = PDRectangle.A4.width
+                            val margin = 28.35f
+
+                            // Header for the appended page
+                            contentStream.beginText()
+                            contentStream.setFont(PDType1Font.HELVETICA_BOLD, 8f)
+                            contentStream.setNonStrokingColor(37, 99, 235) // primary blue
+                            contentStream.newLineAtOffset(margin, height - 18f)
+                            contentStream.showText(stripAccents("ANEXO DE EVIDENCIAS  |  CASE: $caseCodigo"))
+                            contentStream.endText()
+
+                            contentStream.beginText()
+                            contentStream.setFont(PDType1Font.HELVETICA, 8f)
+                            contentStream.setNonStrokingColor(100, 100, 100)
+                            contentStream.newLineAtOffset(width - margin - 80f, height - 18f)
+                            contentStream.showText(stripAccents("Pagina ${pIdx + 1} de $numPagesForCase"))
+                            contentStream.endText()
+
+                            // Draw header line separator
+                            contentStream.setLineWidth(0.5f)
+                            contentStream.setStrokingColor(200, 200, 200)
+                            contentStream.moveTo(margin, height - 22f)
+                            contentStream.lineTo(width - margin, height - 22f)
+                            contentStream.stroke()
+
+                            // Grid layout
+                            val startIdx = pIdx * itemsPerPage
+                            val endIdx = Math.min(startIdx + itemsPerPage, numItems)
+                            val pageCells = cellsInCase.subList(startIdx, endIdx)
+
+                            val cols = 4
+                            val rows = 8
+                            val usableWidth = width - 2 * margin
+                            val usableHeight = height - 2 * margin
+                            val colWidth = usableWidth / cols
+                            val rowHeight = usableHeight / rows
+
+                            for (idx in pageCells.indices) {
+                                appendixProcessed++
+                                val progressRatio = 0.85f + 0.12f * (appendixProcessed.toFloat() / Math.max(1, totalAppendices))
+                                pdfExportProgress.value = progressRatio
+                                pdfExportProgressText.value = "Anexando evidências e fotos (${appendixProcessed}/${totalAppendices})..."
+
+                                val cellInfo = pageCells[idx]
+                                val rIdx = idx / cols
+                                val cIdx = idx % cols
+
+                                val cellX = margin + cIdx * colWidth
+                                val cellY = (height - margin) - (rIdx + 1) * rowHeight
+
+                                // Draw cell border
+                                contentStream.setLineWidth(0.3f)
+                                contentStream.setStrokingColor(220, 220, 220)
+                                contentStream.addRect(cellX, cellY, colWidth, rowHeight)
+                                contentStream.stroke()
+
+                                val padding = 4f
+                                val contentX = cellX + padding
+                                val contentY = cellY + padding
+                                val contentW = colWidth - 2 * padding
+                                val contentH = rowHeight - 2 * padding
+
+                                val textHeight = 20f
+                                val imgMaxW = contentW
+                                val imgMaxH = contentH - textHeight - 2f
+
+                                // Draw photo if available
+                                if (cellInfo.photoBase64 != null) {
+                                    val bitmap = try {
+                                        val decodedBytes = android.util.Base64.decode(cellInfo.photoBase64, android.util.Base64.DEFAULT)
+                                        BitmapFactory.decodeByteArray(decodedBytes, 0, decodedBytes.size)
+                                    } catch (e: Exception) {
+                                        null
+                                    }
+
+                                    if (bitmap != null) {
+                                        val pdImage = try {
+                                            JPEGFactory.createFromImage(document, bitmap)
+                                        } catch (e: Exception) {
+                                            null
+                                        }
+
+                                        if (pdImage != null) {
+                                            val imgW = pdImage.width.toFloat()
+                                            val imgH = pdImage.height.toFloat()
+                                            val ratio = imgW / imgH
+
+                                            val targetW: Float
+                                            val targetH: Float
+                                            if (imgMaxW / ratio <= imgMaxH) {
+                                                targetW = imgMaxW
+                                                targetH = imgMaxW / ratio
+                                            } else {
+                                                targetH = imgMaxH
+                                                targetW = imgMaxH * ratio
+                                            }
+
+                                            val imgDrawX = contentX + (imgMaxW - targetW) / 2f
+                                            val imgDrawY = contentY + textHeight + 2f + (imgMaxH - targetH) / 2f
+
+                                            contentStream.drawImage(pdImage, imgDrawX, imgDrawY, targetW, targetH)
+                                        }
+                                        bitmap.recycle()
+                                    }
+                                } else {
+                                    // Placeholder
+                                    contentStream.setLineWidth(0.3f)
+                                    contentStream.setStrokingColor(240, 240, 240)
+                                    contentStream.addRect(contentX + 10f, contentY + textHeight + 5f, contentW - 20f, imgMaxH - 10f)
+                                    contentStream.stroke()
+
+                                    contentStream.beginText()
+                                    contentStream.setFont(PDType1Font.HELVETICA_OBLIQUE, 5f)
+                                    contentStream.setNonStrokingColor(180, 180, 180)
+                                    contentStream.newLineAtOffset(contentX + 30f, contentY + textHeight + (imgMaxH / 2f) - 2f)
+                                    contentStream.showText(stripAccents("Sem Foto"))
+                                    contentStream.endText()
+                                }
+
+                                // Text line 1: Label
+                                contentStream.beginText()
+                                contentStream.setFont(PDType1Font.HELVETICA_BOLD, 6f)
+                                contentStream.setNonStrokingColor(40, 40, 40)
+                                contentStream.newLineAtOffset(contentX, contentY + 12f)
+                                val labelText = "ETQ: ${cellInfo.item.etiqueta}"
+                                val truncatedLabel = truncateTextToWidth(stripAccents(labelText), PDType1Font.HELVETICA_BOLD, 6f, contentW)
+                                contentStream.showText(truncatedLabel)
+                                contentStream.endText()
+
+                                // Text line 2: Obs/Desc
+                                contentStream.beginText()
+                                contentStream.setFont(PDType1Font.HELVETICA, 5.5f)
+                                contentStream.setNonStrokingColor(120, 120, 120)
+                                contentStream.newLineAtOffset(contentX, contentY + 4f)
+
+                                val obsText = if (cellInfo.item.observacao.trim().isNotEmpty()) {
+                                    cellInfo.item.observacao
+                                } else {
+                                    cellInfo.item.descricao
+                                }
+                                val sanitizedObs = stripAccents(obsText.replace("\n", " ").replace("\r", " "))
+                                val truncatedObs = truncateTextToWidth(sanitizedObs, PDType1Font.HELVETICA, 5.5f, contentW)
+                                contentStream.showText(truncatedObs)
+                                contentStream.endText()
+                            }
+
+                            contentStream.close()
+                        }
+                    }
+                }
             }
 
             pdfExportProgress.value = 0.98f
@@ -2225,209 +2281,216 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
         try {
             document = PDDocument()
             
-            var newPage: PDPage? = null
-            var contentStream: PDPageContentStream? = null
-            var currentY = 0f
-            
-            fun createPageIfNeeded(titleText: String) {
-                if (newPage == null || currentY < 80f) {
-                    contentStream?.close()
-                    newPage = PDPage(PDRectangle.A4)
-                    document.addPage(newPage)
-                    contentStream = PDPageContentStream(document, newPage)
-                    currentY = 750f
-                    
-                    // Draw Header
-                    contentStream?.beginText()
-                    contentStream?.setFont(PDType1Font.HELVETICA_BOLD, 14f)
-                    contentStream?.setNonStrokingColor(37, 99, 235) // primary blue
-                    contentStream?.newLineAtOffset(50f, 785f)
-                    contentStream?.showText(titleText)
-                    contentStream?.endText()
-                    
-                    contentStream?.beginText()
-                    contentStream?.setFont(PDType1Font.HELVETICA, 8f)
-                    contentStream?.setNonStrokingColor(100, 100, 100)
-                    contentStream?.newLineAtOffset(420f, 785f)
-                    contentStream?.showText("Relatório de Fotos & Observações")
-                    contentStream?.endText()
-                    
-                    contentStream?.setLineWidth(1f)
-                    contentStream?.setStrokingColor(37, 99, 235) // Primary Blue
-                    contentStream?.moveTo(50f, 775f)
-                    contentStream?.lineTo(545f, 775f)
-                    contentStream?.stroke()
-                }
-            }
+            class GridCellInfo(
+                val caixa: Caixa,
+                val item: Item,
+                val photoBase64: String?,
+                val isPhoto: Boolean
+            )
 
             val allCaixasInApp = _allCaixas.value
-            var totalItemsWithEvidence = 0
-            val itemsToDraw = mutableListOf<Pair<Caixa, Item>>()
+            val gridCells = mutableListOf<GridCellInfo>()
 
             for (caixaId in caixaIds) {
                 val caixa = allCaixasInApp.find { it.id == caixaId } ?: continue
                 val items = repository.getItensByCaixaSync(caixaId)
                 for (item in items) {
-                    if (item.observacao.trim().isNotEmpty() || item.fotos.isNotEmpty()) {
-                        itemsToDraw.add(caixa to item)
-                        totalItemsWithEvidence++
+                    val rawPhotos = item.fotos ?: emptyList()
+                    val photosList = if (rawPhotos.isEmpty() && !item.fotos.lastOrNull().isNullOrEmpty()) {
+                        listOf(item.fotos.lastOrNull())
+                    } else {
+                        rawPhotos
+                    }
+
+                    if (photosList.isNotEmpty()) {
+                        for (photo in photosList) {
+                            if (!photo.isNullOrEmpty()) {
+                                gridCells.add(GridCellInfo(caixa, item, photo, true))
+                            }
+                        }
+                    } else if (item.observacao.trim().isNotEmpty()) {
+                        gridCells.add(GridCellInfo(caixa, item, null, false))
                     }
                 }
             }
 
-            if (itemsToDraw.isEmpty()) {
-                createPageIfNeeded("Relatório de Evidências (Vazio)")
-                contentStream?.beginText()
-                contentStream?.setFont(PDType1Font.HELVETICA, 12f)
-                contentStream?.setNonStrokingColor(100, 100, 100)
-                contentStream?.newLineAtOffset(50f, 650f)
-                contentStream?.showText("Nenhuma foto ou observação registrada para os Cases selecionados.")
-                contentStream?.endText()
+            if (gridCells.isEmpty()) {
+                val page = PDPage(PDRectangle.A4)
+                document.addPage(page)
+                val contentStream = PDPageContentStream(document, page)
+                contentStream.beginText()
+                contentStream.setFont(PDType1Font.HELVETICA, 12f)
+                contentStream.setNonStrokingColor(100, 100, 100)
+                contentStream.newLineAtOffset(50f, 650f)
+                contentStream.showText("Nenhuma foto ou observacao registrada para os Cases selecionados.")
+                contentStream.endText()
+                contentStream.close()
             } else {
+                val groupedCells = gridCells.groupBy { it.caixa.codigo }
                 var processedCount = 0
-                for ((caixa, item) in itemsToDraw) {
-                    processedCount++
-                    val progressRatio = 0.10f + 0.85f * (processedCount.toFloat() / totalItemsWithEvidence)
-                    pdfExportProgress.value = progressRatio
-                    pdfExportProgressText.value = "Gerando evidência ${processedCount}/${totalItemsWithEvidence}..."
+                val totalCells = gridCells.size
 
-                    createPageIfNeeded("Relatório de Observações e Fotos")
-                    
-                    if (currentY < 180f) {
-                        newPage = null
-                        createPageIfNeeded("Relatório de Observações e Fotos")
-                    }
+                for ((caseCodigo, cellsInCase) in groupedCells) {
+                    val numItems = cellsInCase.size
+                    val itemsPerPage = 32
+                    val numPagesForCase = Math.ceil(numItems.toDouble() / itemsPerPage).toInt()
 
-                    currentY -= 25f
-                    // Case and Item Header
-                    contentStream?.beginText()
-                    contentStream?.setFont(PDType1Font.HELVETICA_BOLD, 11f)
-                    contentStream?.setNonStrokingColor(37, 99, 235) // primary blue
-                    contentStream?.newLineAtOffset(50f, currentY)
-                    contentStream?.showText("CASE: ${caixa.codigo}  |  ETIQUETA: ${item.etiqueta}")
-                    contentStream?.endText()
+                    for (pIdx in 0 until numPagesForCase) {
+                        val page = PDPage(PDRectangle.A4)
+                        document.addPage(page)
+                        val contentStream = PDPageContentStream(document, page)
 
-                    currentY -= 15f
-                    // Description
-                    contentStream?.beginText()
-                    contentStream?.setFont(PDType1Font.HELVETICA_BOLD, 9f)
-                    contentStream?.setNonStrokingColor(50, 50, 50)
-                    contentStream?.newLineAtOffset(50f, currentY)
-                    contentStream?.showText("Descrição: ")
-                    contentStream?.endText()
+                        val height = PDRectangle.A4.height
+                        val width = PDRectangle.A4.width
+                        val margin = 28.35f
 
-                    contentStream?.beginText()
-                    contentStream?.setFont(PDType1Font.HELVETICA, 9f)
-                    contentStream?.setNonStrokingColor(80, 80, 80)
-                    contentStream?.newLineAtOffset(110f, currentY)
-                    try {
-                        contentStream?.showText(item.descricao.take(65))
-                    } catch (e: Exception) {
-                        contentStream?.showText(stripAccents(item.descricao.take(65)))
-                    }
-                    contentStream?.endText()
+                        // Header
+                        contentStream.beginText()
+                        contentStream.setFont(PDType1Font.HELVETICA_BOLD, 8f)
+                        contentStream.setNonStrokingColor(37, 99, 235) // primary blue
+                        contentStream.newLineAtOffset(margin, height - 18f)
+                        contentStream.showText(stripAccents("RELATORIO DE EVIDENCIAS FOTOGRAFICAS  |  CASE: $caseCodigo"))
+                        contentStream.endText()
 
-                    currentY -= 14f
-                    // Status row
-                    val statusStr = "Recebido: ${if (item.recebido) "Sim" else "Não"}  |  Enviado: ${if (item.envio) "Sim" else "Não"}  |  Ausente: ${if (item.ausente) "Sim" else "Não"}"
-                    contentStream?.beginText()
-                    contentStream?.setFont(PDType1Font.HELVETICA, 9f)
-                    contentStream?.setNonStrokingColor(100, 100, 100)
-                    contentStream?.newLineAtOffset(50f, currentY)
-                    contentStream?.showText(statusStr)
-                    contentStream?.endText()
+                        contentStream.beginText()
+                        contentStream.setFont(PDType1Font.HELVETICA, 8f)
+                        contentStream.setNonStrokingColor(100, 100, 100)
+                        contentStream.newLineAtOffset(width - margin - 80f, height - 18f)
+                        contentStream.showText(stripAccents("Pagina ${pIdx + 1} de $numPagesForCase"))
+                        contentStream.endText()
 
-                    // Observation
-                    if (item.observacao.trim().isNotEmpty()) {
-                        currentY -= 14f
-                        val status = item.statusObservacao ?: "ok"
-                        val (r, g, b) = when (status.lowercase()) {
-                            "ok" -> Triple(0, 150, 60)
-                            "atencao" -> Triple(230, 140, 0)
-                            "grave", "problema" -> Triple(220, 38, 38)
-                            else -> Triple(0, 0, 0)
-                        }
-                        
-                        contentStream?.beginText()
-                        contentStream?.setFont(PDType1Font.HELVETICA_BOLD, 9f)
-                        contentStream?.setNonStrokingColor(r, g, b)
-                        contentStream?.newLineAtOffset(50f, currentY)
-                        contentStream?.showText("Obs: ")
-                        contentStream?.endText()
+                        // Draw divider line
+                        contentStream.setLineWidth(0.5f)
+                        contentStream.setStrokingColor(200, 200, 200)
+                        contentStream.moveTo(margin, height - 22f)
+                        contentStream.lineTo(width - margin, height - 22f)
+                        contentStream.stroke()
 
-                        contentStream?.beginText()
-                        contentStream?.setFont(PDType1Font.HELVETICA_OBLIQUE, 9f)
-                        contentStream?.setNonStrokingColor(r, g, b)
-                        contentStream?.newLineAtOffset(80f, currentY)
-                        try {
-                            contentStream?.showText(item.observacao)
-                        } catch (e: Exception) {
-                            contentStream?.showText(stripAccents(item.observacao))
-                        }
-                        contentStream?.endText()
-                    }
+                        // Grid layout
+                        val startIdx = pIdx * itemsPerPage
+                        val endIdx = Math.min(startIdx + itemsPerPage, numItems)
+                        val pageCells = cellsInCase.subList(startIdx, endIdx)
 
-                    // Photos
-                    val rawPhotos = item.fotos ?: emptyList()
-                    if (rawPhotos.isNotEmpty()) {
-                        currentY -= 10f
-                        for ((photoIndex, photoBase64) in rawPhotos.withIndex()) {
-                            if (photoBase64.isNullOrEmpty()) continue
-                            
-                            val bitmap: Bitmap? = try {
-                                val decodedBytes = android.util.Base64.decode(photoBase64, android.util.Base64.DEFAULT)
-                                BitmapFactory.decodeByteArray(decodedBytes, 0, decodedBytes.size)
-                            } catch (e: Exception) {
-                                null
-                            }
+                        val cols = 4
+                        val rows = 8
+                        val usableWidth = width - 2 * margin
+                        val usableHeight = height - 2 * margin
+                        val colWidth = usableWidth / cols
+                        val rowHeight = usableHeight / rows
 
-                            if (bitmap != null) {
-                                val pdImage: PDImageXObject? = try {
-                                    JPEGFactory.createFromImage(document, bitmap)
+                        for (idx in pageCells.indices) {
+                            processedCount++
+                            val progressRatio = 0.10f + 0.85f * (processedCount.toFloat() / Math.max(1, totalCells))
+                            pdfExportProgress.value = progressRatio
+                            pdfExportProgressText.value = "Gerando evidência ${processedCount}/${totalCells}..."
+
+                            val cellInfo = pageCells[idx]
+                            val rIdx = idx / cols
+                            val cIdx = idx % cols
+
+                            val cellX = margin + cIdx * colWidth
+                            val cellY = (height - margin) - (rIdx + 1) * rowHeight
+
+                            // Draw cell border
+                            contentStream.setLineWidth(0.3f)
+                            contentStream.setStrokingColor(220, 220, 220)
+                            contentStream.addRect(cellX, cellY, colWidth, rowHeight)
+                            contentStream.stroke()
+
+                            val padding = 4f
+                            val contentX = cellX + padding
+                            val contentY = cellY + padding
+                            val contentW = colWidth - 2 * padding
+                            val contentH = rowHeight - 2 * padding
+
+                            val textHeight = 20f
+                            val imgMaxW = contentW
+                            val imgMaxH = contentH - textHeight - 2f
+
+                            // Draw photo if available
+                            if (cellInfo.photoBase64 != null) {
+                                val bitmap = try {
+                                    val decodedBytes = android.util.Base64.decode(cellInfo.photoBase64, android.util.Base64.DEFAULT)
+                                    BitmapFactory.decodeByteArray(decodedBytes, 0, decodedBytes.size)
                                 } catch (e: Exception) {
                                     null
                                 }
 
-                                if (pdImage != null) {
-                                    val imgWidth = pdImage.width.toFloat()
-                                    val imgHeight = pdImage.height.toFloat()
-                                    val aspectRatio = imgWidth / imgHeight
-
-                                    var targetWidth = 350f
-                                    var targetHeight = 350f / aspectRatio
-
-                                    if (targetHeight > 220f) {
-                                        targetHeight = 220f
-                                        targetWidth = 220f * aspectRatio
+                                if (bitmap != null) {
+                                    val pdImage = try {
+                                        JPEGFactory.createFromImage(document, bitmap)
+                                    } catch (e: Exception) {
+                                        null
                                     }
 
-                                    if (currentY - targetHeight < 50f) {
-                                        newPage = null
-                                        createPageIfNeeded("Relatório de Observações e Fotos")
-                                        currentY -= 20f
-                                    }
+                                    if (pdImage != null) {
+                                        val imgW = pdImage.width.toFloat()
+                                        val imgH = pdImage.height.toFloat()
+                                        val ratio = imgW / imgH
 
-                                    val startX = 50f + (495f - targetWidth) / 2f
-                                    currentY -= targetHeight
-                                    contentStream?.drawImage(pdImage, startX, currentY, targetWidth, targetHeight)
-                                    currentY -= 15f
+                                        val targetW: Float
+                                        val targetH: Float
+                                        if (imgMaxW / ratio <= imgMaxH) {
+                                            targetW = imgMaxW
+                                            targetH = imgMaxW / ratio
+                                        } else {
+                                            targetH = imgMaxH
+                                            targetW = imgMaxH * ratio
+                                        }
+
+                                        val imgDrawX = contentX + (imgMaxW - targetW) / 2f
+                                        val imgDrawY = contentY + textHeight + 2f + (imgMaxH - targetH) / 2f
+
+                                        contentStream.drawImage(pdImage, imgDrawX, imgDrawY, targetW, targetH)
+                                    }
+                                    bitmap.recycle()
                                 }
-                                bitmap.recycle()
-                            }
-                        }
-                    }
+                            } else {
+                                // Placeholder
+                                contentStream.setLineWidth(0.3f)
+                                contentStream.setStrokingColor(240, 240, 240)
+                                contentStream.addRect(contentX + 10f, contentY + textHeight + 5f, contentW - 20f, imgMaxH - 10f)
+                                contentStream.stroke()
 
-                    // Separation line
-                    currentY -= 10f
-                    contentStream?.setLineWidth(0.5f)
-                    contentStream?.setStrokingColor(220, 220, 220)
-                    contentStream?.moveTo(50f, currentY)
-                    contentStream?.lineTo(545f, currentY)
-                    contentStream?.stroke()
+                                contentStream.beginText()
+                                contentStream.setFont(PDType1Font.HELVETICA_OBLIQUE, 5f)
+                                contentStream.setNonStrokingColor(180, 180, 180)
+                                contentStream.newLineAtOffset(contentX + 30f, contentY + textHeight + (imgMaxH / 2f) - 2f)
+                                contentStream.showText(stripAccents("Sem Foto"))
+                                contentStream.endText()
+                            }
+
+                            // Text line 1: Label
+                            contentStream.beginText()
+                            contentStream.setFont(PDType1Font.HELVETICA_BOLD, 6f)
+                            contentStream.setNonStrokingColor(40, 40, 40)
+                            contentStream.newLineAtOffset(contentX, contentY + 12f)
+                            val labelText = "ETQ: ${cellInfo.item.etiqueta}"
+                            val truncatedLabel = truncateTextToWidth(stripAccents(labelText), PDType1Font.HELVETICA_BOLD, 6f, contentW)
+                            contentStream.showText(truncatedLabel)
+                            contentStream.endText()
+
+                            // Text line 2: Obs/Desc
+                            contentStream.beginText()
+                            contentStream.setFont(PDType1Font.HELVETICA, 5.5f)
+                            contentStream.setNonStrokingColor(120, 120, 120)
+                            contentStream.newLineAtOffset(contentX, contentY + 4f)
+
+                            val obsText = if (cellInfo.item.observacao.trim().isNotEmpty()) {
+                                cellInfo.item.observacao
+                            } else {
+                                cellInfo.item.descricao
+                            }
+                            val sanitizedObs = stripAccents(obsText.replace("\n", " ").replace("\r", " "))
+                            val truncatedObs = truncateTextToWidth(sanitizedObs, PDType1Font.HELVETICA, 5.5f, contentW)
+                            contentStream.showText(truncatedObs)
+                            contentStream.endText()
+                        }
+
+                        contentStream.close()
+                    }
                 }
             }
-
-            contentStream?.close()
 
             pdfExportProgress.value = 0.98f
             pdfExportProgressText.value = "Salvando relatório..."
